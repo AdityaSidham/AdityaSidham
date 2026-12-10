@@ -52,13 +52,13 @@ Ask MySQL or MongoDB a question in plain English. It reads the live schema, writ
 <sub>Python, Streamlit, Gemini API, MySQL, MongoDB</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://adityasidham.site"><img src="assets/portfolio-zoom.webp" alt="Scrolling the portfolio hero: a camera pushes from night over Los Angeles into one lit window, a phone on a desk, and a runner drawn in 33 points"></a>
+<a href="https://adityasidham.site"><img src="assets/portfolio-fly.webp" alt="Scrolling the portfolio hero: dusk over Los Angeles from Griffith Park, down over downtown to USC, through one lit window and onto a workbench with six small working models"></a>
 <h3><a href="https://github.com/AdityaSidham/Adi_Portfolio">adityasidham.site</a></h3>
-My portfolio. Scrolling pushes a canvas camera through six nested Runway stills, locking onto each target before it moves. Plain HTML, CSS and JavaScript.
+My portfolio. Scrolling flies a WebGL2 camera over Los Angeles at dusk, through one lit window at USC and onto a workbench with small working models of six projects. The city is generated in the browser, with no 3D files or video. Plain HTML, CSS and JavaScript.
 <br><br>
-<b>0</b> runtime dependencies, <b>34 KB</b> of code gzipped, captions at <b>4.2:1+</b> contrast
+<b>0</b> frameworks, <b>0</b> third-party requests on first view, <b>5.2:1+</b> text contrast
 <br><br>
-<sub>HTML, CSS, JavaScript, Canvas, Runway</sub>
+<sub>HTML, CSS, JavaScript, WebGL2, SVG</sub>
 </td>
 </tr>
 </table>
@@ -118,5 +118,5 @@ Before the software got serious, I was debugging with a multimeter as often as a
   <br>
   <a href="mailto:sidham@usc.edu">sidham@usc.edu</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/adityasidham/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://adityasidham.site">adityasidham.site</a>
   <br><br>
-  <sub>Los Angeles, from Mumbai. Scene stills made with Runway. Photos and screenshots are real.</sub>
+  <sub>Los Angeles, from Mumbai. The header and project card scenes were made with Runway. The portfolio clip is a recording of the live site, and photos and screenshots are real.</sub>
 </p>
