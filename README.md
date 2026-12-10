@@ -1,4 +1,4 @@
-<a href="https://adityasidham.site"><img src="assets/header.jpg" alt="Aditya Sidham. I build AI that sees. Applied AI, iOS and backend engineer in Los Angeles, finishing an M.S. in Applied Data Science at USC in December 2026. Beside the text, a photo of Aditya on a hill above Los Angeles with a 33-point pose skeleton and the label 'aditya 0.99, engineer, runner'." width="100%"></a>
+<a href="https://adityasidham.site"><img src="assets/banner.jpg" alt="Aditya Sidham. I build things you can try. AI engineer, full-stack developer and data analyst in Los Angeles, finishing an M.S. in Applied Data Science at USC in December 2026. Behind the text, the portfolio's drawn Los Angeles at dusk, seen from Griffith Park." width="100%"></a>
 
 <p align="center">
   <a href="https://adityasidham.site"><img src="https://img.shields.io/badge/site-adityasidham.site-7C93FF?style=for-the-badge&labelColor=0D1424" alt="Website: adityasidham.site"></a>
@@ -23,7 +23,7 @@ I'm finishing an M.S. in Applied Data Science at USC (December 2026), after a B.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AdityaSidham/FitandFine"><img src="assets/card-fitandfine.jpg" alt="FitandFine: a solo-built iOS nutrition app with four AI agents behind it"></a>
+<a href="https://github.com/AdityaSidham/FitandFine"><img src="assets/fitandfine.jpg" alt="FitandFine: a solo-built iOS nutrition app that reads food labels, drawn as a phone on a stand beside a soup can"></a>
 <h3><a href="https://github.com/AdityaSidham/FitandFine">FitandFine</a></h3>
 Nutrition tracking that adapts to the person using it. Barcode and label scanning, Apple Health data, and four Gemini agents that read labels, review your week, suggest meals and propose calorie changes you approve. I built all of it.
 <br><br>
@@ -32,7 +32,7 @@ Nutrition tracking that adapts to the person using it. Barcode and label scannin
 <sub>SwiftUI, SwiftData, HealthKit, FastAPI, PostgreSQL, Redis, Celery, Gemini API, AWS</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AdityaSidham/FitformAPP"><img src="assets/card-fitform.jpg" alt="FitForm: a patent-pending camera coach that checks exercise form"></a>
+<a href="https://github.com/AdityaSidham/FitformAPP"><img src="assets/fitform.jpg" alt="FitForm: a camera coach that counts a rep only when you finish it, drawn as a wooden figure curling a dumbbell beside a rep counter"></a>
 <h3><a href="https://github.com/AdityaSidham/FitformAPP">FitForm</a></h3>
 A webcam coach that tracks 33 body landmarks, turns them into joint angles, and counts a rep only when it completes the full range. It led to a published patent application.
 <br><br>
@@ -43,7 +43,7 @@ A webcam coach that tracks 33 body landmarks, turns them into joint angles, and 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AdityaSidham/Chat-DB"><img src="assets/card-chatdb.jpg" alt="Chat-DB: ask MySQL or MongoDB a question in plain English"></a>
+<a href="https://github.com/AdityaSidham/Chat-DB"><img src="assets/chatdb.jpg" alt="Chat-DB: ask MySQL or MongoDB a question in plain English, drawn as a monitor with a bar chart beside a card cabinet"></a>
 <h3><a href="https://github.com/AdityaSidham/Chat-DB">Chat-DB</a></h3>
 Ask MySQL or MongoDB a question in plain English. It reads the live schema, writes the SQL or aggregation pipeline, shows it and runs it. I led the four-person USC team.
 <br><br>
@@ -105,9 +105,9 @@ Before the software got serious, I was debugging with a multimeter as often as a
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://adityasidham.site/FireandSmokeDetectionPage.html"><img src="assets/build-safesense.jpg" alt="Aditya presenting the SafeSense scale-model home at the CIIA exhibition"></a><br><b><a href="https://adityasidham.site/FireandSmokeDetectionPage.html">SafeSense</a></b>, 2023<br>An ESP8266 fire and smoke alarm that reaches you over GSM and Wi-Fi when nobody is home.</td>
-<td width="33%" valign="top"><a href="https://adityasidham.site/FaceandHanddetection.html"><img src="assets/build-facehand.jpg" alt="Webcam frame with hand landmarks, a face box and five lit LEDs"></a><br><b><a href="https://adityasidham.site/FaceandHanddetection.html">Face &amp; Hand Recognition</a></b>, 2021<br>Count raised fingers on camera and light the same number of LEDs through an Arduino.</td>
-<td width="33%" valign="top"><a href="https://adityasidham.site/RoboticArm.html"><img src="assets/build-roboticarm.jpg" alt="Servo-driven robotic arm"></a><br><b><a href="https://adityasidham.site/RoboticArm.html">Gesture-Controlled Robotic Arm</a></b>, 2018<br>A servo arm, later extended to mirror your hand through a gyroscope.</td>
+<td width="33%" valign="top"><a href="https://adityasidham.site/FireandSmokeDetectionPage.html"><img src="assets/safesense.jpg" alt="The SafeSense scale model home on artificial turf, with an LCD on its wall and a toy fire truck beside it"></a><br><b><a href="https://adityasidham.site/FireandSmokeDetectionPage.html">SafeSense</a></b>, 2023<br>An ESP8266 fire and smoke alarm that reaches you over GSM and Wi-Fi when nobody is home.</td>
+<td width="33%" valign="top"><a href="https://adityasidham.site/FaceandHanddetection.html"><img src="assets/facehand.jpg" alt="The live detection window with hand landmarks, a face box and the number five, with lit LEDs in front"></a><br><b><a href="https://adityasidham.site/FaceandHanddetection.html">Face &amp; Hand Recognition</a></b>, 2021<br>Count raised fingers on camera and light the same number of LEDs through an Arduino.</td>
+<td width="33%" valign="top"><a href="https://adityasidham.site/RoboticArm.html"><img src="assets/roboticarm.jpg" alt="The black servo robotic arm with its base, shoulder, elbow and gripper"></a><br><b><a href="https://adityasidham.site/RoboticArm.html">Gesture-Controlled Robotic Arm</a></b>, 2018<br>A servo arm, later extended to mirror your hand through a gyroscope.</td>
 </tr>
 </table>
 
@@ -118,5 +118,5 @@ Before the software got serious, I was debugging with a multimeter as often as a
   <br>
   <a href="mailto:sidham@usc.edu">sidham@usc.edu</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/adityasidham/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://adityasidham.site">adityasidham.site</a>
   <br><br>
-  <sub>Los Angeles, from Mumbai. The header and project card scenes were made with Runway. The portfolio clip is a recording of the live site, and photos and screenshots are real.</sub>
+  <sub>Los Angeles, from Mumbai. The city and models are drawn in code, and the photos are real.</sub>
 </p>
