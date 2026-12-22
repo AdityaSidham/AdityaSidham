@@ -1,8 +1,8 @@
-<a href="https://adityasidham.site"><img src="assets/banner.jpg" alt="Aditya Sidham. I build things you can try. AI engineer, full-stack developer and data analyst in Los Angeles, finishing an M.S. in Applied Data Science at USC in December 2026. Behind the text, the portfolio's drawn Los Angeles at dusk, seen from Griffith Park." width="100%"></a>
+<a href="https://adityasidham.site"><img src="assets/banner.jpg" alt="Aditya Sidham. I build things you can try. AI engineer who ships full-stack apps, finishing an M.S. in Applied Data Science at USC in December 2026. Behind the text, the portfolio's drawn Los Angeles at dusk, seen from Griffith Park." width="100%"></a>
 
 <p align="center">
   <a href="https://adityasidham.site"><img src="https://img.shields.io/badge/site-adityasidham.site-7C93FF?style=for-the-badge&labelColor=0D1424" alt="Website: adityasidham.site"></a>
-  <a href="https://adityasidham.site/assets/resume/Aditya_Sidham_Resume.pdf"><img src="https://img.shields.io/badge/r%C3%A9sum%C3%A9-PDF-ECE9E1?style=for-the-badge&labelColor=0D1424" alt="Résumé (PDF)"></a>
+  <a href="https://adityasidham.site/assets/resume/Aditya_Sidham_Resume.pdf"><img src="https://img.shields.io/badge/resume-PDF-ECE9E1?style=for-the-badge&labelColor=0D1424" alt="Resume (PDF)"></a>
   <a href="https://www.linkedin.com/in/adityasidham/"><img src="https://img.shields.io/badge/LinkedIn-adityasidham-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1424" alt="LinkedIn"></a>
   <a href="mailto:sidham@usc.edu"><img src="https://img.shields.io/badge/email-say%20hello-7C93FF?style=for-the-badge&labelColor=0D1424" alt="Email"></a>
   <a href="https://www.strava.com/athletes/186930143"><img src="https://img.shields.io/badge/Strava-training%20log-FC4C02?style=for-the-badge&logo=strava&logoColor=white&labelColor=0D1424" alt="Strava"></a>
@@ -27,9 +27,9 @@ I'm finishing an M.S. in Applied Data Science at USC (December 2026), after a B.
 <h3><a href="https://github.com/AdityaSidham/FitandFine">FitandFine</a></h3>
 Nutrition tracking that adapts to the person using it. Barcode and label scanning, Apple Health data, and four Gemini agents that read labels, review your week, suggest meals and propose calorie changes you approve. I built all of it.
 <br><br>
-<b>&lt;500 ms</b> barcode to food card, <b>50,000+</b> USDA foods, <b>85%+</b> label-field accuracy
+<b>&lt;500 ms</b> barcode to food card, <b>14</b> fields read from a label, <b>85%+</b> correct in my own testing. In development.
 <br><br>
-<sub>SwiftUI, SwiftData, HealthKit, FastAPI, PostgreSQL, Redis, Celery, Gemini API, AWS</sub>
+<sub>SwiftUI, SwiftData, HealthKit, FastAPI, PostgreSQL, Redis, Celery, Gemini API, Docker</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/AdityaSidham/FitformAPP"><img src="assets/fitform.jpg" alt="FitForm: a camera coach that counts a rep only when you finish it, drawn as a wooden figure curling a dumbbell beside a rep counter"></a>
@@ -52,9 +52,9 @@ Ask MySQL or MongoDB a question in plain English. It reads the live schema, writ
 <sub>Python, Streamlit, Gemini API, MySQL, MongoDB</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://adityasidham.site"><img src="assets/portfolio-fly.webp" alt="Scrolling the portfolio hero: dusk over Los Angeles from Griffith Park, down over downtown to USC, through one lit window and onto a workbench with six small working models"></a>
+<a href="https://adityasidham.site"><img src="assets/portfolio-fly.webp" alt="The tour of the portfolio: dusk over Los Angeles from Griffith Park, down over downtown to USC, through one lit window and onto a workbench with six small working models"></a>
 <h3><a href="https://github.com/AdityaSidham/Adi_Portfolio">adityasidham.site</a></h3>
-My portfolio. Scrolling flies a WebGL2 camera over Los Angeles at dusk, through one lit window at USC and onto a workbench with small working models of six projects. The city is generated in the browser, with no 3D files or video. Plain HTML, CSS and JavaScript.
+My portfolio. Case studies with demos you can run, and a tour that flies a WebGL2 camera over Los Angeles at dusk, through one lit window at USC and onto a workbench with small working models of six projects. The city is generated in the browser, with no 3D files or video. Plain HTML, CSS and JavaScript.
 <br><br>
 <b>0</b> frameworks, <b>0</b> third-party requests on first view, <b>5.2:1+</b> text contrast
 <br><br>
@@ -67,7 +67,7 @@ My portfolio. Scrolling flies a WebGL2 camera over Los Angeles at dusk, through 
 
 | | Role | What I did |
 |---|---|---|
-| **USC Ronald Tutor Campus Center**<br><sub>Los Angeles, 2025 to now</sub> | Student Supervisor | Built a scheduling portal for **40+** student associates that totals each person's weekly hours as shifts are picked, cutting weekly scheduling from **3 hours to 1**. It checks each pick against availability and booked shifts, allowing back-to-back shifts but flagging overlaps, which brought double bookings down from **8 to 2** a week. |
+| **USC Ronald Tutor Campus Center**<br><sub>Los Angeles, 2025 to now</sub> | Student Supervisor | Built a scheduling portal for **40+** student associates that totals each person's weekly hours as shifts are picked, cutting weekly scheduling from **3 hours to 1** ([case study](https://adityasidham.site/scheduling-portal)). It checks each pick against availability and booked shifts, allowing back-to-back shifts but flagging overlaps, which brought double bookings down from **8 to 2** a week. |
 | **LTIMindtree** (now LTM)<br><sub>Mumbai, Sep to Dec 2024</sub> | Junior Software Engineer | Queued elevator fault reports in Amazon SQS from a Python / Flask API, cutting 95th-percentile response time from **800 to 200 ms** in a load test. Keyed DynamoDB writes by event ID so replaying **10,000** messages created no duplicate records, and scaled Kubernetes workers with queue depth to clear a backlog of **20,000** reports in **6 minutes** instead of 18. |
 | **Tata Consultancy Services**<br><sub>Navi Mumbai, Jan to May 2024</sub> | Software Development Intern | Built a Java / Spring Boot importer with row-level validation for the Central Plan Scheme Monitoring project, cutting correction time for a 500-record scheme file from **40 to 15 minutes**. Moved each scheme's rules behind a shared Java interface so **4** schemes use one import path, and replaced pairwise ID checks with a hash set, taking duplicate checks on a 10,000-row batch from **12 seconds to 0.2**. |
 | **Aces Invensys Technologies**<br><sub>Navi Mumbai, May to Jun 2023</sub> | IoT Intern | Built a Python / MQTT pipeline that turned live beacon signals into positions, accurate to about **±10 cm** in testing. |
@@ -105,9 +105,9 @@ Before the software got serious, I was debugging with a multimeter as often as a
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://adityasidham.site/FireandSmokeDetectionPage.html"><img src="assets/safesense.jpg" alt="The SafeSense scale model home on artificial turf, with an LCD on its wall and a toy fire truck beside it"></a><br><b><a href="https://adityasidham.site/FireandSmokeDetectionPage.html">SafeSense</a></b>, 2023<br>An ESP8266 fire and smoke alarm that reaches you over GSM and Wi-Fi when nobody is home.</td>
-<td width="33%" valign="top"><a href="https://adityasidham.site/FaceandHanddetection.html"><img src="assets/facehand.jpg" alt="The live detection window with hand landmarks, a face box and the number five, with lit LEDs in front"></a><br><b><a href="https://adityasidham.site/FaceandHanddetection.html">Face &amp; Hand Recognition</a></b>, 2021<br>Count raised fingers on camera and light the same number of LEDs through an Arduino.</td>
-<td width="33%" valign="top"><a href="https://adityasidham.site/RoboticArm.html"><img src="assets/roboticarm.jpg" alt="The black servo robotic arm with its base, shoulder, elbow and gripper"></a><br><b><a href="https://adityasidham.site/RoboticArm.html">Gesture-Controlled Robotic Arm</a></b>, 2018<br>A servo arm, later extended to mirror your hand through a gyroscope.</td>
+<td width="33%" valign="top"><a href="https://adityasidham.site/safesense"><img src="assets/safesense.jpg" alt="The SafeSense scale model home on artificial turf, with an LCD on its wall and a toy fire truck beside it"></a><br><b><a href="https://adityasidham.site/safesense">SafeSense</a></b>, 2023<br>An ESP8266 fire and smoke alarm that reaches you over GSM and Wi-Fi when nobody is home.</td>
+<td width="33%" valign="top"><a href="https://adityasidham.site/face-and-hand"><img src="assets/facehand.jpg" alt="The live detection window with hand landmarks, a face box and the number five, with lit LEDs in front"></a><br><b><a href="https://adityasidham.site/face-and-hand">Face &amp; Hand Recognition</a></b>, 2021<br>Count raised fingers on camera and light the same number of LEDs through an Arduino.</td>
+<td width="33%" valign="top"><a href="https://adityasidham.site/robotic-arm"><img src="assets/roboticarm.jpg" alt="The black servo robotic arm with its base, shoulder, elbow and gripper"></a><br><b><a href="https://adityasidham.site/robotic-arm">Gesture-Controlled Robotic Arm</a></b>, 2018<br>A servo arm, later extended to mirror your hand through a gyroscope.</td>
 </tr>
 </table>
 
