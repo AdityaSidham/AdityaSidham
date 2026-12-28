@@ -61,6 +61,16 @@ My portfolio. Case studies with demos you can run, and a tour that flies a WebGL
 <sub>HTML, CSS, JavaScript, WebGL2, SVG</sub>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<h3><a href="https://github.com/AdityaSidham/cutline-sql-leakcheck">sql-leakcheck</a></h3>
+A CLI that catches training-data SQL that uses information from after prediction time. It flags unsafe joins, windows and aggregates, then reruns the query in DuckDB to show which training examples change.
+<br><br>
+<b>54 of 60</b> labeled queries decided correctly, <b>6</b> undecided, <b>0</b> wrong.
+<br><br>
+<sub>Python, DuckDB, sqlglot</sub>
+</td>
+</tr>
 </table>
 
 ## Where I've worked
