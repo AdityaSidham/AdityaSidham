@@ -12,7 +12,7 @@
 
 I build complete systems around models that look at the real world: the camera or the label photo, the backend that turns it into data, and the app a person actually uses. Then I stay past the demo and fix what breaks when real people use it.
 
-I'm finishing an M.S. in Applied Data Science at USC (December 2026), after a B.Tech in Computer Engineering from DY Patil RAIT and enterprise backend work at LTIMindtree and TCS. I'm looking for **full-time roles in AI, iOS and backend engineering**, and for early-stage teams that need someone to own a problem end to end.
+I finished an M.S. in Applied Data Science at USC in December 2026, after a B.Tech in Computer Engineering from DY Patil RAIT and enterprise backend work at LTIMindtree and TCS. I'm looking for **full-time roles in AI, iOS and backend engineering**, and for early-stage teams that need someone to own a problem end to end.
 
 - **Building** [FitandFine](https://github.com/AdityaSidham/FitandFine), a solo iOS nutrition platform: SwiftUI app, FastAPI backend, four AI agents.
 - **Published** Indian patent application 202421099595 for [FitForm](https://github.com/AdityaSidham/FitformAPP), as a co-applicant.
@@ -77,7 +77,7 @@ A CLI that catches training-data SQL that uses information from after prediction
 
 | | Role | What I did |
 |---|---|---|
-| **USC Ronald Tutor Campus Center**<br><sub>Los Angeles, 2025 to now</sub> | Student Supervisor | Built a scheduling portal for **40+** student associates that totals each person's weekly hours as shifts are picked, cutting weekly scheduling from **3 hours to 1** ([case study](https://adityasidham.site/scheduling-portal)). It checks each pick against availability and booked shifts, allowing back-to-back shifts but flagging overlaps, which brought double bookings down from **8 to 2** a week. |
+| **USC Ronald Tutor Campus Center**<br><sub>Los Angeles, 2025 to Dec 2026</sub> | Student Supervisor | Built a scheduling portal for **40+** student associates that totals each person's weekly hours as shifts are picked, cutting weekly scheduling from **3 hours to 1** ([case study](https://adityasidham.site/scheduling-portal)). It checks each pick against availability and booked shifts, allowing back-to-back shifts but flagging overlaps, which brought double bookings down from **8 to 2** a week. |
 | **LTIMindtree** (now LTM)<br><sub>Mumbai, Sep to Dec 2024</sub> | Junior Software Engineer | Queued elevator fault reports in Amazon SQS from a Python / Flask API, cutting 95th-percentile response time from **800 to 200 ms** in a load test. Keyed DynamoDB writes by event ID so replaying **10,000** messages created no duplicate records, and scaled Kubernetes workers with queue depth to clear a backlog of **20,000** reports in **6 minutes** instead of 18. |
 | **Tata Consultancy Services**<br><sub>Navi Mumbai, Jan to May 2024</sub> | Software Development Intern | Built a Java / Spring Boot importer with row-level validation for the Central Plan Scheme Monitoring project, cutting correction time for a 500-record scheme file from **40 to 15 minutes**. Moved each scheme's rules behind a shared Java interface so **4** schemes use one import path, and replaced pairwise ID checks with a hash set, taking duplicate checks on a 10,000-row batch from **12 seconds to 0.2**. |
 | **Aces Invensys Technologies**<br><sub>Navi Mumbai, May to Jun 2023</sub> | IoT Intern | Built a Python / MQTT pipeline that turned live beacon signals into positions, accurate to about **±10 cm** in testing. |
