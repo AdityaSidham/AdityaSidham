@@ -84,7 +84,7 @@ A CLI that catches training-data SQL that uses information from after prediction
 
 | School | Degree | |
 |---|---|---|
-| **University of Southern California**<br><sub>Los Angeles, 2025 to Dec 2026</sub> | M.S. Applied Data Science | GPA 3.52. Natural language processing, machine learning for data science, data mining. |
+| **University of Southern California**<br><sub>Los Angeles, 2025 to Dec 2026</sub> | M.S. Applied Data Science | GPA 3.55. Natural language processing, machine learning for data science, data mining. |
 | **DY Patil Ramrao Adik Institute of Technology**<br><sub>Navi Mumbai, 2020 to 2024</sub> | B.Tech Computer Engineering, Data Science specialization | GPA 3.68. Computer vision, IoT and robotics projects. |
 
 ## Toolbox
