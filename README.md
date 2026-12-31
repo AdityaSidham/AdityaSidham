@@ -52,9 +52,9 @@ Ask MySQL or MongoDB a question in plain English. It reads the live schema, writ
 <sub>Python, Streamlit, Gemini API, MySQL, MongoDB</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://adityasidham.site"><img src="assets/portfolio-fly.webp" alt="The tour of the portfolio: dusk over Los Angeles from Griffith Park, down over downtown to USC, through one lit window and onto a workbench with six small working models"></a>
+<a href="https://adityasidham.site"><img src="assets/portfolio-fly.webp" alt="The portfolio's homepage as you scroll: a ribbon of lights over Los Angeles at sunset, then the same lights as a food label, an athlete with dumbbells, a database and a week of shifts, and a flight down through USC's campus to a bench with six small working models"></a>
 <h3><a href="https://github.com/AdityaSidham/Adi_Portfolio">adityasidham.site</a></h3>
-My portfolio. Case studies with demos you can run, and a tour that flies a WebGL2 camera over Los Angeles at dusk, through one lit window at USC and onto a workbench with small working models of six projects. The city is generated in the browser, with no 3D files or video. Plain HTML, CSS and JavaScript.
+My portfolio. Case studies with demos you can run. On the homepage, about 9,000 lights over Los Angeles turn into each project as you scroll, then the camera drops through a classroom window at USC and lands on a bench with small working models of six projects. The city is generated in the browser with WebGL2, with no 3D files or video. Plain HTML, CSS and JavaScript.
 <br><br>
 <b>0</b> frameworks, <b>0</b> third-party requests on first view, <b>5.2:1+</b> text contrast
 <br><br>
