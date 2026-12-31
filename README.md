@@ -1,4 +1,4 @@
-<a href="https://adityasidham.site"><img src="assets/banner.jpg" alt="Aditya Sidham. I build things you can try. AI engineer who ships full-stack apps, finishing an M.S. in Applied Data Science at USC in December 2026. Behind the text, the portfolio's drawn Los Angeles at dusk, seen from Griffith Park." width="100%"></a>
+<a href="https://adityasidham.site"><img src="assets/banner.jpg" alt="Aditya Sidham, AI engineer and app developer. I build full-stack apps. M.S. in Applied Data Science, USC, December 2026. Behind the text, a ribbon of lights over the portfolio's drawn Los Angeles at sunset." width="100%"></a>
 
 <p align="center">
   <a href="https://adityasidham.site"><img src="https://img.shields.io/badge/site-adityasidham.site-7C93FF?style=for-the-badge&labelColor=0D1424" alt="Website: adityasidham.site"></a>
